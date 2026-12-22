@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "setup": "npm ci",
+    "run": "BROWSER=none npm run dev -- --host 127.0.0.1 --port 5190 --strictPort"
+  }
+}
